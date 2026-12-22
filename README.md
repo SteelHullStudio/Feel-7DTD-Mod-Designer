@@ -1,5 +1,6 @@
 # Feel 7DTD Mod Designer
 A Unity editor toolkit to **create, inspect, and ship** mods for *7 Days to Die (7DTD)*.  
+By the maker of the Feel mods. The current Feel mods for 7 Days to Die 3.5, also as Day8 resources: https://day8.steelhullstudio.nl/  
 > This project is under active development. **Always back up your mods** before editing.
 
 ---
